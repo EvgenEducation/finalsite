@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Реєстрація — Івент компанія</title>
+  <meta name="description" content="Створення нового акаунта">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap&subset=cyrillic" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-hidden="true" tabindex="-1">
+  <div class="page">
+
+    <header class="header">
+      <a class="logo" href="index.html" aria-label="На початок сторінки">
+        <img src="img/logo.png" alt="Логотип компанії">
+      </a>
+
+      <a class="hdr-item hdr-phone" href="tel:+380977775577">
+        <span class="hdr-circle"><img src="img/mobile.png" alt=""></span>
+        <span class="hdr-text">+38 (097) 777-55-77</span>
+      </a>
+
+      <div class="hdr-item hdr-city">
+        <span class="hdr-circle"><img src="img/locate.png" alt=""></span>
+        <span class="hdr-text">м. Кривий Ріг</span>
+      </div>
+
+      <a class="pill pill--dark hdr-events" href="#events">Наші івенти</a>
+      <a class="pill pill--light hdr-reg" href="register.html">Реєстрація</a>
+      
+
+      <label class="burger" for="menu-toggle" role="button" aria-label="Відкрити меню"><span></span><span></span></label>
+    </header>
+
+    <main class="main">
+      <section class="auth">
+        <h1 class="auth__title">Реєстрація</h1>
+        <p class="auth__subtitle">Створіть акаунт, щоб замовляти заходи</p>
+
+        <div class="tabs" role="tablist">
+          <a href="login.html" class="tabs__item">Вхід</a>
+          <a href="register.html" class="tabs__item tabs__item--active" aria-current="page">Реєстрація</a>
+        </div>
+
+        <form class="form" action="#" method="post">
+          <div class="field">
+            <label class="field__label" for="name">Ім'я</label>
+            <input class="field__input" type="text" id="name" name="name"
+                   placeholder="Ваше ім'я" autocomplete="name" required>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="phone">Телефон</label>
+            <input class="field__input" type="tel" id="phone" name="phone"
+                   placeholder="+38 (0__) ___-__-__" autocomplete="tel" required>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="email">Електронна пошта</label>
+            <input class="field__input" type="email" id="email" name="email"
+                   placeholder="name@example.com" autocomplete="email" required>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="password">Пароль</label>
+            <input class="field__input" type="password" id="password" name="password"
+                   placeholder="Мінімум 8 символів" autocomplete="new-password" minlength="8" required>
+          </div>
+
+          <label class="check">
+            <input type="checkbox" name="agree" required>
+            <span>Я погоджуюсь з <a href="#">умовами використання</a> та політикою конфіденційності</span>
+          </label>
+
+          <button class="btn btn--gradient" type="submit">Зареєструватися</button>
+        </form>
+
+        <p class="form__switch">
+          Вже є акаунт? <a href="login.html">Увійти</a>
+        </p>
+      </section>
+    </main>
+
+    <footer class="sec footer" id="contacts">
+    <div class="lines" aria-hidden="true"></div>
+
+    <a class="logo logo--footer" href="#top" aria-label="На початок сторінки">
+      <img src="img/logo.png" alt="Логотип компанії">
+    </a>
+
+    <a class="hdr-item ft-phone" href="tel:+380977775577">
+      <span class="hdr-circle"><img src="img/mobile.png" alt=""></span>
+      <span class="hdr-text">+38 (097) 777-55-77</span>
+    </a>
+
+    <div class="hdr-item ft-days">
+      <span class="hdr-circle"><img src="img/kaledar.png" alt=""></span>
+      <span class="hdr-text">Пн — Нд цілодобово</span>
+    </div>
+
+    <div class="hdr-item ft-city">
+      <span class="hdr-circle"><img src="img/locate.png" alt=""></span>
+      <span class="hdr-text">м. Кривий Ріг</span>
+    </div>
+
+    <a class="btn-route" href="https://www.google.com/maps/search/?api=1&amp;query=%D0%9A%D1%80%D0%B8%D0%B2%D0%B8%D0%B9+%D0%A0%D1%96%D0%B3" target="_blank" rel="noopener">Побудувати маршрут</a>
+
+    <a class="pill pill--dark ft-events" href="#events">Наші івенти</a>
+    <a class="pill pill--light ft-reg" href="#top">Реєстрація</a>
+
+    <a class="to-top" href="#top" aria-label="Піднятися нагору">
+      <img class="to-top__icon" src="img/arrows/grayUpArrow.png" alt="">
+      <span class="to-top__label">піднятися нагору</span>
+    </a>
+  </footer>
+
+  
+
+  </div>
+  <div class="menu" id="menu">
+  <a class="menu__logo" href="#top"><img src="img/logo.png" alt="Логотип компанії"></a>
+  <label class="menu__close" for="menu-toggle" role="button" aria-label="Закрити меню">
+    <svg viewBox="0 0 22 22" width="22" height="22" aria-hidden="true"><path d="M1.5 1.5l19 19M20.5 1.5l-19 19" fill="none" stroke="#f69020" stroke-width="2.4" stroke-linecap="round"/></svg>
+  </label>
+  <div class="hdr-item menu__city">
+    <span class="hdr-circle"><img src="img/locate.png" alt=""></span>
+    <span class="hdr-text">м. Кривий Ріг</span>
+  </div>
+  <a class="hdr-item menu__phone" href="tel:+380977775577">
+    <span class="hdr-circle"><img src="img/mobile.png" alt=""></span>
+    <span class="hdr-text">+38 (097) 777-55-77</span>
+  </a>
+  <a class="pill pill--dark menu__events" href="#events">Наші івенти</a>
+  <a class="pill pill--light menu__reg" href="#contacts">Реєстрація</a>
+</div>
+</body>
+</html>

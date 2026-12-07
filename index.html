@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Створюємо унікальні свята — івент-компанія | м. Кривий Ріг</title>
+  <meta name="description" content="Організація свят під ключ у м. Кривий Ріг: дні народження, тімбілдінги, корпоративи. Унікальні концепції, прозорий кошторис, персональний менеджер 24/7.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap: ПЕРЕД style.css, щоб ваші стилі мали пріоритет -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Карусель не змінює вашу верстку: .gallery позиціонується як раніше */
+    .events__carousel,
+    .events__carousel .carousel-inner { display: contents; }
+    .events__carousel .carousel-item {
+      position: static;
+      float: none;
+      width: auto;
+      margin: 0;
+      transition: none;
+      transform: none !important;
+    }
+  </style>
+</head>
+<body>
+
+<input type="checkbox" id="menu-toggle" class="menu-toggle" aria-hidden="true" tabindex="-1">
+
+<div class="page" id="top">
+
+  <section class="sec hero">
+    <div class="lines" aria-hidden="true"></div>
+
+    <header class="header">
+      <a class="logo" href="#top" aria-label="На початок сторінки">
+        <img src="img/logo.png" alt="Логотип компанії">
+      </a>
+
+      <a class="hdr-item hdr-phone" href="tel:+380977775577">
+        <span class="hdr-circle"><img src="img/mobile.png" alt=""></span>
+        <span class="hdr-text">+38 (097) 777-55-77</span>
+      </a>
+
+      <div class="hdr-item hdr-city">
+        <span class="hdr-circle"><img src="img/locate.png" alt=""></span>
+        <span class="hdr-text">м. Кривий Ріг</span>
+      </div>
+
+      <a class="pill pill--dark hdr-events" href="#events">Наші івенти</a>
+      <a class="pill pill--light hdr-reg" href="register.html">Реєстрація</a>
+      
+
+      <label class="burger" for="menu-toggle" role="button" aria-label="Відкрити меню"><span></span><span></span></label>
+    </header>
+
+    <img class="hero__photo" src="img/team.png" alt="Команда гостей під час тімбілдінгу">
+
+    <h1 class="hero__title">Створюємо унікальні свята</h1>
+    <p class="hero__city">м. Кривий Ріг</p>
+
+    <ul class="perks">
+      <li class="perk perk--1">
+        <img src="img/true.png" alt="">
+        <p>Максимальна концентрація позитивних емоцій</p>
+      </li>
+      <li class="perk perk--2">
+        <img src="img/true.png" alt="">
+        <p>Повне занурення в атмосферу концептуального відпочинку</p>
+      </li>
+      <li class="perk perk--3">
+        <img src="img/true.png" alt="">
+        <p>Якісні фото і відеозвіти</p>
+      </li>
+    </ul>
+
+    <a class="btn-cta hero__cta" href="#contacts">Замовити захід</a>
+
+    <div class="badge" aria-label="Відповідаємо цілодобово">
+      <div class="badge__ring" style="--l:1.2rem;--t:1.2rem;--s:24.4rem;--il:-21.31%;--it:-14.34%;--iw:142.62%">
+        <span class="ov"><img src="img/24hours/badge1.png" alt=""></span>
+      </div>
+      <div class="badge__ring" style="--l:1.2rem;--t:1.2rem;--s:24.4rem;--il:-21.31%;--it:-14.34%;--iw:142.62%">
+        <span class="ov"><img src="img/24hours/badge2.png" alt=""></span>
+      </div>
+      <div class="badge__ring" style="--l:0rem;--t:0rem;--s:26.9rem;--il:-19.33%;--it:-13.01%;--iw:138.66%">
+        <span class="ov"><img src="img/24hours/badge3.png" alt=""></span>
+      </div>
+      <div class="badge__ring" style="--l:3.8rem;--t:3.9rem;--s:19.2rem;--il:-27.08%;--it:-18.23%;--iw:154.16%">
+        <span class="ov"><img src="img/24hours/badge4.png" alt=""></span>
+      </div>
+      <img class="badge__icon" src="img/24hours/24hours.png" alt="">
+      <p class="badge__label">Відповідаємо</p>
+      <p class="badge__strong">Цілодобово</p>
+    </div>
+
+    <ul class="strip">
+      <li class="strip__card" style="--ix:2.3rem;--iy:2rem;--is:8.2rem;--lx:13.3rem;--ly:6.4rem;--tx:20.4rem;--ty:4.3rem;--tw:22.4rem;--mix:.2rem;--miy:2.6rem;--mis:4.43rem;--mlx:4.9rem;--mly:5.14rem;--mtx:7.52rem;--mty:.5rem;--mtw:8.26rem">
+        <span class="ico" style="--gi:8.34% 8.34% 8.33% 8.33%;--ii:-1.46%"><span class="ico__g"><span class="ico__i"><img src="img/key.png" alt=""></span></span></span>
+        <span class="strip__line"><img src="img/line.png" alt=""></span>
+        <p>Організація «під ключ» без вашої рутини</p>
+      </li>
+      <li class="strip__card" style="--ix:4.8rem;--iy:2.1rem;--is:7.9rem;--lx:15.1rem;--ly:6.4rem;--tx:22.3rem;--ty:3.4rem;--tw:25.2rem;--mix:.17rem;--miy:2.62rem;--mis:4.34rem;--mlx:4.66rem;--mly:5.07rem;--mtx:6.1rem;--mty:.3rem;--mtw:12.2rem">
+        <span class="ico"><img src="img/shield.png" alt=""></span>
+        <span class="strip__line"><img src="img/line.png" alt=""></span>
+        <p>Прозорий кошторис та захист від прихованих витрат</p>
+      </li>
+      <li class="strip__card" style="--ix:2.9rem;--iy:2.2rem;--is:8.6rem;--lx:14.5rem;--ly:6.5rem;--tx:22rem;--ty:3.9rem;--tw:22.5rem;--mix:-.22rem;--miy:2.79rem;--mis:4.73rem;--mlx:4.53rem;--mly:5.15rem;--mtx:6.29rem;--mty:.29rem;--mtw:8.58rem">
+        <span class="ico" style="--gi:7.29% 17.79% 7.54% 17.9%;--ii:-1.02% -1.36%"><span class="ico__g"><span class="ico__i"><img src="img/humanoid.png" alt=""></span></span></span>
+        <span class="strip__line"><img src="img/line.png" alt=""></span>
+        <p>Унікальні концепції та індивідуальний сценарій</p>
+      </li>
+      <li class="strip__card" style="--ix:3.2rem;--iy:2.2rem;--is:8.6rem;--lx:14.9rem;--ly:6.5rem;--tx:22.4rem;--ty:4.3rem;--tw:19.5rem;--mix:.42rem;--miy:2.84rem;--mis:4.62rem;--mlx:5.43rem;--mly:5.15rem;--mtx:7.5rem;--mty:1.2rem;--mtw:8.3rem">
+        <span class="ico"><img src="img/cake.png" alt=""></span>
+        <span class="strip__line"><img src="img/line.png" alt=""></span>
+        <p>Знижка у день народження</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="sec events" id="events">
+    <div class="lines lines--col2" aria-hidden="true"></div>
+
+    <!-- Bootstrap-карусель галереї -->
+    <div id="eventsCarousel" class="carousel slide events__carousel"
+         data-bs-ride="false" data-bs-wrap="false" data-bs-touch="true">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="gallery">
+            <img class="gallery__main" src="img/events/event1.png" alt="Атмосфера заходу">
+            <ul class="gallery__thumbs">
+            <li><img src="img/events/event2.png" alt=""></li>
+            <li><img src="img/events/event3.png" alt=""></li>
+            <li><img src="img/events/event4.png" alt=""></li>
+            <li><img src="img/events/event5.png" alt=""></li>
+            <li><img src="img/events/event6.png" alt=""></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="gallery">
+            <img class="gallery__main" src="img/events/event2.png" alt="Атмосфера заходу">
+            <ul class="gallery__thumbs">
+            <li><img src="img/events/event3.png" alt=""></li>
+            <li><img src="img/events/event4.png" alt=""></li>
+            <li><img src="img/events/event5.png" alt=""></li>
+            <li><img src="img/events/event6.png" alt=""></li>
+            <li><img src="img/events/event1.png" alt=""></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="gallery">
+            <img class="gallery__main" src="img/events/event3.png" alt="Атмосфера заходу">
+            <ul class="gallery__thumbs">
+            <li><img src="img/events/event4.png" alt=""></li>
+            <li><img src="img/events/event5.png" alt=""></li>
+            <li><img src="img/events/event6.png" alt=""></li>
+            <li><img src="img/events/event1.png" alt=""></li>
+            <li><img src="img/events/event2.png" alt=""></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="gallery">
+            <img class="gallery__main" src="img/events/event4.png" alt="Атмосфера заходу">
+            <ul class="gallery__thumbs">
+            <li><img src="img/events/event5.png" alt=""></li>
+            <li><img src="img/events/event6.png" alt=""></li>
+            <li><img src="img/events/event1.png" alt=""></li>
+            <li><img src="img/events/event2.png" alt=""></li>
+            <li><img src="img/events/event3.png" alt=""></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="gallery">
+            <img class="gallery__main" src="img/events/event5.png" alt="Атмосфера заходу">
+            <ul class="gallery__thumbs">
+            <li><img src="img/events/event6.png" alt=""></li>
+            <li><img src="img/events/event1.png" alt=""></li>
+            <li><img src="img/events/event2.png" alt=""></li>
+            <li><img src="img/events/event3.png" alt=""></li>
+            <li><img src="img/events/event4.png" alt=""></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="gallery">
+            <img class="gallery__main" src="img/events/event6.png" alt="Атмосфера заходу">
+            <ul class="gallery__thumbs">
+            <li><img src="img/events/event1.png" alt=""></li>
+            <li><img src="img/events/event2.png" alt=""></li>
+            <li><img src="img/events/event3.png" alt=""></li>
+            <li><img src="img/events/event4.png" alt=""></li>
+            <li><img src="img/events/event5.png" alt=""></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="gallery">
+            <img class="gallery__main" src="img/events/event1.png" alt="Атмосфера заходу">
+            <ul class="gallery__thumbs">
+            <li><img src="img/events/event2.png" alt=""></li>
+            <li><img src="img/events/event3.png" alt=""></li>
+            <li><img src="img/events/event4.png" alt=""></li>
+            <li><img src="img/events/event5.png" alt=""></li>
+            <li><img src="img/events/event6.png" alt=""></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="gallery">
+            <img class="gallery__main" src="img/events/event2.png" alt="Атмосфера заходу">
+            <ul class="gallery__thumbs">
+            <li><img src="img/events/event3.png" alt=""></li>
+            <li><img src="img/events/event4.png" alt=""></li>
+            <li><img src="img/events/event5.png" alt=""></li>
+            <li><img src="img/events/event6.png" alt=""></li>
+            <li><img src="img/events/event1.png" alt=""></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="gallery">
+            <img class="gallery__main" src="img/events/event3.png" alt="Атмосфера заходу">
+            <ul class="gallery__thumbs">
+            <li><img src="img/events/event4.png" alt=""></li>
+            <li><img src="img/events/event5.png" alt=""></li>
+            <li><img src="img/events/event6.png" alt=""></li>
+            <li><img src="img/events/event1.png" alt=""></li>
+            <li><img src="img/events/event2.png" alt=""></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="gallery">
+            <img class="gallery__main" src="img/events/event4.png" alt="Атмосфера заходу">
+            <ul class="gallery__thumbs">
+            <li><img src="img/events/event5.png" alt=""></li>
+            <li><img src="img/events/event6.png" alt=""></li>
+            <li><img src="img/events/event1.png" alt=""></li>
+            <li><img src="img/events/event2.png" alt=""></li>
+            <li><img src="img/events/event3.png" alt=""></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="gallery">
+            <img class="gallery__main" src="img/events/event5.png" alt="Атмосфера заходу">
+            <ul class="gallery__thumbs">
+            <li><img src="img/events/event6.png" alt=""></li>
+            <li><img src="img/events/event1.png" alt=""></li>
+            <li><img src="img/events/event2.png" alt=""></li>
+            <li><img src="img/events/event3.png" alt=""></li>
+            <li><img src="img/events/event4.png" alt=""></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="gallery">
+            <img class="gallery__main" src="img/events/event6.png" alt="Атмосфера заходу">
+            <ul class="gallery__thumbs">
+            <li><img src="img/events/event1.png" alt=""></li>
+            <li><img src="img/events/event2.png" alt=""></li>
+            <li><img src="img/events/event3.png" alt=""></li>
+            <li><img src="img/events/event4.png" alt=""></li>
+            <li><img src="img/events/event5.png" alt=""></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="gallery">
+            <img class="gallery__main" src="img/events/event1.png" alt="Атмосфера заходу">
+            <ul class="gallery__thumbs">
+            <li><img src="img/events/event2.png" alt=""></li>
+            <li><img src="img/events/event3.png" alt=""></li>
+            <li><img src="img/events/event4.png" alt=""></li>
+            <li><img src="img/events/event5.png" alt=""></li>
+            <li><img src="img/events/event6.png" alt=""></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="gallery">
+            <img class="gallery__main" src="img/events/event2.png" alt="Атмосфера заходу">
+            <ul class="gallery__thumbs">
+            <li><img src="img/events/event3.png" alt=""></li>
+            <li><img src="img/events/event4.png" alt=""></li>
+            <li><img src="img/events/event5.png" alt=""></li>
+            <li><img src="img/events/event6.png" alt=""></li>
+            <li><img src="img/events/event1.png" alt=""></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="gallery">
+            <img class="gallery__main" src="img/events/event3.png" alt="Атмосфера заходу">
+            <ul class="gallery__thumbs">
+            <li><img src="img/events/event4.png" alt=""></li>
+            <li><img src="img/events/event5.png" alt=""></li>
+            <li><img src="img/events/event6.png" alt=""></li>
+            <li><img src="img/events/event1.png" alt=""></li>
+            <li><img src="img/events/event2.png" alt=""></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="gallery">
+            <img class="gallery__main" src="img/events/event4.png" alt="Атмосфера заходу">
+            <ul class="gallery__thumbs">
+            <li><img src="img/events/event5.png" alt=""></li>
+            <li><img src="img/events/event6.png" alt=""></li>
+            <li><img src="img/events/event1.png" alt=""></li>
+            <li><img src="img/events/event2.png" alt=""></li>
+            <li><img src="img/events/event3.png" alt=""></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="gallery">
+            <img class="gallery__main" src="img/events/event5.png" alt="Атмосфера заходу">
+            <ul class="gallery__thumbs">
+            <li><img src="img/events/event6.png" alt=""></li>
+            <li><img src="img/events/event1.png" alt=""></li>
+            <li><img src="img/events/event2.png" alt=""></li>
+            <li><img src="img/events/event3.png" alt=""></li>
+            <li><img src="img/events/event4.png" alt=""></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="events__title">Наші заходи</h2>
+    <p class="events__sub">Ознайомтеся з атмосферою заходу</p>
+
+    <ul class="tabs">
+      <li class="tabs__btn is-active">День народження</li>
+      <li class="tabs__btn">Тімбілдінг</li>
+      <li class="tabs__btn">Корпоративи</li>
+    </ul>
+
+    <ul class="feats">
+      <li class="feat feat--1">
+        <img class="feat__icon" src="img/formats.png" alt="">
+        <span>Багато різних форматів</span>
+      </li>
+      <li class="feat feat--2">
+        <img class="feat__icon" src="img/tools.png" alt="">
+        <span>Професійне обладнання</span>
+      </li>
+    </ul>
+
+    <div class="slider-nav">
+      <button class="slider-nav__btn slider-nav__btn--prev is-disabled" type="button" aria-label="Попередній слайд" disabled
+              data-bs-target="#eventsCarousel" data-bs-slide="prev">
+        <img class="slider-nav__img slider-nav__img--on"  src="img/arrows/whiteLeftArrow.png" alt="">
+        <img class="slider-nav__img slider-nav__img--off" src="img/arrows/grayLeftArrow.png" alt="">
+      </button>
+
+      <p class="slider-nav__count"><b>1</b> <span>з 17</span></p>
+
+      <button class="slider-nav__btn slider-nav__btn--next" type="button" aria-label="Наступний слайд"
+              data-bs-target="#eventsCarousel" data-bs-slide="next">
+        <img class="slider-nav__img slider-nav__img--on"  src="img/arrows/whiteRightArrow.png" alt="">
+        <img class="slider-nav__img slider-nav__img--off" src="img/arrows/grayRightArrow.png" alt="">
+      </button>
+    </div>
+
+    <a class="btn-cta btn-cta--sm events__cta" href="#contacts">Замовити захід</a>
+  </section>
+
+  <section class="sec adv" id="advantages">
+    <div class="lines lines--col2" aria-hidden="true"></div>
+
+    <img class="adv__photo" src="img/cakes.png" alt="Святкові капкейки з іскрами">
+
+    <h2 class="adv__title">Наші переваги</h2>
+    <p class="adv__sub">Чому гості обирають нас</p>
+
+    <ul class="adv__cards">
+      <li class="adv-card adv-card--1">
+        <span class="ico" style="--gi:10.79% 7.12% 9% 7.42%;--ii:-.75% -.7% 0 -.7%"><span class="ico__g"><span class="ico__i"><img src="img/sixEyes/verity.png" alt=""></span></span></span>
+        <h3>База перевірених підрядників та партнерські знижки</h3>
+      </li>
+      <li class="adv-card adv-card--2">
+        <span class="ico" style="--gi:12.41% 4.88% 6.78% 4.64%;--ii:-.56% -.5%"><span class="ico__g"><span class="ico__i"><img src="img/sixEyes/blox.png" alt=""></span></span></span>
+        <h3>Сучасні технології та шовковий сервіс (Digital &amp; WoW-ефекти)</h3>
+      </li>
+      <li class="adv-card adv-card--3">
+        <span class="ico" style="--gi:8.33% 16.67%;--ii:-.9% -1.13% -.9% -1.12%"><span class="ico__g"><span class="ico__i"><img src="img/sixEyes/humin.png" alt=""></span></span></span>
+        <h3>Персональний менеджер 24/7</h3>
+      </li>
+      <li class="adv-card adv-card--4">
+        <span class="ico"><img src="img/sixEyes/where.png" alt=""></span>
+        <h3>Масштабованість та досвід роботи з будь-яким форматом</h3>
+      </li>
+      <li class="adv-card adv-card--5">
+        <span class="ico"><img src="img/sixEyes/lawyer.png" alt=""></span>
+        <h3>Чітка юридична відповідальність і безпека</h3>
+      </li>
+      <li class="adv-card adv-card--6">
+        <span class="ico" style="--gi:0 6.25%;--ii:0"><span class="ico__g"><span class="ico__i"><img src="img/sixEyes/shield.png" alt=""></span></span></span>
+        <h3>Конфіденційність та захист приватності</h3>
+      </li>
+    </ul>
+
+    <a class="btn-cta btn-cta--sm adv__cta" href="#contacts">Замовити захід</a>
+  </section>
+
+  <section class="sec faq" id="faq">
+    <div class="lines lines--col2" aria-hidden="true"></div>
+
+    <h2 class="faq__title">Питання та відповіді</h2>
+    <p class="faq__sub">Ми підготували відповіді на найчастіші запитання</p>
+
+    <div class="faq__list">
+      <details class="faq__item" name="faq" open>
+        <summary class="faq__head"><span class="faq__text">Скільки у вас програм?</span><span class="faq__toggle" aria-hidden="true"><span class="faq__arrow faq__arrow--up"><span class="ov" style="inset:-8.73% -15.9%"><img src="img/arrowUp.png" alt=""></span></span><span class="faq__arrow faq__arrow--down"><span class="ov" style="inset:-8.73% -15.9%"><img src="img/arrowDown.png" alt=""></span></span></span></summary>
+        <div class="faq__body"><p>Більше 70 програм на кожен вид заходу</p></div>
+      </details>
+
+      <details class="faq__item" name="faq">
+        <summary class="faq__head"><span class="faq__text">А якщо під час заходу щось піде не так (погода, затримка артиста)?</span><span class="faq__toggle" aria-hidden="true"><span class="faq__arrow faq__arrow--up"><span class="ov" style="inset:-8.73% -15.9%"><img src="img/arrowUp.png" alt=""></span></span><span class="faq__arrow faq__arrow--down"><span class="ov" style="inset:-8.73% -15.9%"><img src="img/arrowDown.png" alt=""></span></span></span></summary>
+        <div class="faq__body"><p>Якщо зіпсується погода, ми заздалегідь передбачаємо намети, дощовики або сусідній критий майданчик, щоб гості лишалися в комфорті. Якщо затримується артист, ведучий запускає інтерактиви, а діджей тримає динаміку, поки ми гнучко перебудовуємо таймінг програми.</p></div>
+      </details>
+
+      <details class="faq__item" name="faq">
+        <summary class="faq__head"><span class="faq__text">Чи можемо ми залучити своїх підрядників (наприклад, нашого фотографа чи ведучого)?</span><span class="faq__toggle" aria-hidden="true"><span class="faq__arrow faq__arrow--up"><span class="ov" style="inset:-8.73% -15.9%"><img src="img/arrowUp.png" alt=""></span></span><span class="faq__arrow faq__arrow--down"><span class="ov" style="inset:-8.73% -15.9%"><img src="img/arrowDown.png" alt=""></span></span></span></summary>
+        <div class="faq__body"><p>Так, звісно, ви можете залучити власних перевірених фахівців — ми відкриті до співпраці з вашою командою. Нам потрібно буде лише заздалегідь узгодити їхній технічний райдер, таймінг та правила роботи на локації, щоб інтегрувати їх у загальний сценарій без накладок.</p></div>
+      </details>
+
+      <details class="faq__item" name="faq">
+        <summary class="faq__head"><span class="faq__text">Що входить у послугу організації «під ключ»?</span><span class="faq__toggle" aria-hidden="true"><span class="faq__arrow faq__arrow--up"><span class="ov" style="inset:-8.73% -15.9%"><img src="img/arrowUp.png" alt=""></span></span><span class="faq__arrow faq__arrow--down"><span class="ov" style="inset:-8.73% -15.9%"><img src="img/arrowDown.png" alt=""></span></span></span></summary>
+        <div class="faq__body"><p>Організація «під ключ» означає, що ми беремо на себе весь цикл підготовки та проведення заходу від ідеї до фінального демонтажу. Ми розробляємо концепцію і сценарій, підбираємо та бронюємо локацію, формуємо і контролюємо бюджет, шукаємо та координуємо всіх підрядників — від кейтерингу й технічного забезпечення до ведучих, артистів і декору. У день події наша команда працює на майданчику, керує логістикою, таймінгом та вирішує будь-які поточні питання, а від вас потрібне лише узгодження ключових рішень на старті.</p></div>
+      </details>
+
+      <details class="faq__item" name="faq">
+        <summary class="faq__head"><span class="faq__text">Чи працюєте ви за договором та з безготівковим розрахунком?</span><span class="faq__toggle" aria-hidden="true"><span class="faq__arrow faq__arrow--up"><span class="ov" style="inset:-8.73% -15.9%"><img src="img/arrowUp.png" alt=""></span></span><span class="faq__arrow faq__arrow--down"><span class="ov" style="inset:-8.73% -15.9%"><img src="img/arrowDown.png" alt=""></span></span></span></summary>
+        <div class="faq__body"><p>Так, ми працюємо офіційно: перед початком підготовки підписуємо договір, де чітко фіксуємо перелік послуг, бюджет, терміни та відповідальність сторін. Оплата здійснюється за безготівковим розрахунком на розрахунковий рахунок компанії, а після завершення заходу ми надаємо всі необхідні закриваючі документи та акти виконаних робіт.</p></div>
+      </details>
+
+      <details class="faq__item" name="faq">
+        <summary class="faq__head"><span class="faq__text">За скільки часу до події краще до вас звертатися?</span><span class="faq__toggle" aria-hidden="true"><span class="faq__arrow faq__arrow--up"><span class="ov" style="inset:-8.73% -15.9%"><img src="img/arrowUp.png" alt=""></span></span><span class="faq__arrow faq__arrow--down"><span class="ov" style="inset:-8.73% -15.9%"><img src="img/arrowDown.png" alt=""></span></span></span></summary>
+        <div class="faq__body"><p>Оптимально звертатися за один-два місяці до події, щоб спокійно підібрати хорошу локацію, зафіксувати потрібних підрядників і без поспіху опрацювати деталі. Для масштабних івентів, виїздів або пікових дат краще починати за два-три місяці, але якщо захід терміновий, ми теж беремося за нього і збираємо рішення у стислі строки за наявності вільних ресурсів.</p></div>
+      </details>
+
+      <details class="faq__item" name="faq">
+        <summary class="faq__head"><span class="faq__text">Скільки коштують ваші послуги та від чого залежить ціна?</span><span class="faq__toggle" aria-hidden="true"><span class="faq__arrow faq__arrow--up"><span class="ov" style="inset:-8.73% -15.9%"><img src="img/arrowUp.png" alt=""></span></span><span class="faq__arrow faq__arrow--down"><span class="ov" style="inset:-8.73% -15.9%"><img src="img/arrowDown.png" alt=""></span></span></span></summary>
+        <div class="faq__body"><p>Вартість наших послуг розраховується індивідуально під кожен проєкт і зазвичай становить фіксований гонорар або відсоток від загального бюджету заходу, залежно від обсягу робіт. Підсумкова ціна самого івенту залежить від кількості гостей, рівня та вартості локації, складності сценарію, технічного оснащення, шоу-програми, кейтерингу та логістики. Після короткого брифу ми готуємо прозорий кошторис із кількома варіантами бюджету, щоб ви бачили, за що саме платите і на чому можна оптимізувати витрати без втрати якості.</p></div>
+      </details>
+    </div>
+
+    <div class="faq__aside">
+      <span class="faq__shadow faq__shadow--1"><span class="ov" style="inset:-50.67% -15.38%"><img src="img/shadow.png" alt=""></span></span>
+      <span class="faq__shadow faq__shadow--2"><span class="ov" style="inset:-50.67% -15.38%"><img src="img/shadow.png" alt=""></span></span>
+      <div class="faq__bg"><img src="img/bg.png" alt=""></div>
+      <img class="faq__slippers" src="img/tapki.png" alt="М’яке взуття для танців">
+      <p class="faq__lead">На кожному нашому заході ми безкоштовно облаштовуємо спеціальну зону «SOS-Beauty» зі змінним м’яким взуттям для танців, засобами для догляду за одягом і косметичними дрібницями, щоб ви та ваші гості почувалися абсолютно комфортно до останньої хвилини свята.</p>
+      <a class="btn-cta btn-cta--sm faq__cta" href="#contacts">Замовити захід</a>
+    </div>
+  </section>
+
+  <footer class="sec footer" id="contacts">
+    <div class="lines" aria-hidden="true"></div>
+
+    <a class="logo logo--footer" href="#top" aria-label="На початок сторінки">
+      <img src="img/logo.png" alt="Логотип компанії">
+    </a>
+
+    <a class="hdr-item ft-phone" href="tel:+380977775577">
+      <span class="hdr-circle"><img src="img/mobile.png" alt=""></span>
+      <span class="hdr-text">+38 (097) 777-55-77</span>
+    </a>
+
+    <div class="hdr-item ft-days">
+      <span class="hdr-circle"><img src="img/kaledar.png" alt=""></span>
+      <span class="hdr-text">Пн — Нд цілодобово</span>
+    </div>
+
+    <div class="hdr-item ft-city">
+      <span class="hdr-circle"><img src="img/locate.png" alt=""></span>
+      <span class="hdr-text">м. Кривий Ріг</span>
+    </div>
+
+    <a class="btn-route" href="https://www.google.com/maps/search/?api=1&amp;query=%D0%9A%D1%80%D0%B8%D0%B2%D0%B8%D0%B9+%D0%A0%D1%96%D0%B3" target="_blank" rel="noopener">Побудувати маршрут</a>
+
+    <a class="pill pill--dark ft-events" href="#events">Наші івенти</a>
+    <a class="pill pill--light ft-reg" href="register.html">Реєстрація</a>
+
+    <a class="to-top" href="#top" aria-label="Піднятися нагору">
+      <img class="to-top__icon" src="img/arrows/grayUpArrow.png" alt="">
+      <span class="to-top__label">піднятися нагору</span>
+    </a>
+  </footer>
+
+</div>
+
+<div class="menu" id="menu">
+  <a class="menu__logo" href="#top"><img src="img/logo.png" alt="Логотип компанії"></a>
+  <label class="menu__close" for="menu-toggle" role="button" aria-label="Закрити меню">
+    <svg viewBox="0 0 22 22" width="22" height="22" aria-hidden="true"><path d="M1.5 1.5l19 19M20.5 1.5l-19 19" fill="none" stroke="#f69020" stroke-width="2.4" stroke-linecap="round"/></svg>
+  </label>
+  <div class="hdr-item menu__city">
+    <span class="hdr-circle"><img src="img/locate.png" alt=""></span>
+    <span class="hdr-text">м. Кривий Ріг</span>
+  </div>
+  <a class="hdr-item menu__phone" href="tel:+380977775577">
+    <span class="hdr-circle"><img src="img/mobile.png" alt=""></span>
+    <span class="hdr-text">+38 (097) 777-55-77</span>
+  </a>
+  <a class="pill pill--dark menu__events" href="#events">Наші івенти</a>
+  <a class="pill pill--light menu__reg" href="#contacts">Реєстрація</a>
+</div>
+
+<a class="tg" href="https://t.me/" target="_blank" rel="noopener" aria-label="Зв’язатися з нами в Telegram">
+  <span class="tg__circle"><img src="img/tgCircle.png" alt=""></span>
+  <img class="tg__icon" src="img/telegram.png" alt="">
+  <span class="tg__label">зв’язатися з нами</span>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
